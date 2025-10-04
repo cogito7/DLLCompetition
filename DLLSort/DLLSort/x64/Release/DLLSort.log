@@ -1,0 +1,8 @@
+﻿  DLLSort.cpp
+C:\Users\TheMy\DLLSort\DLLSort\DLLSort.cpp(2,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+     Creating library C:\Users\TheMy\DLLSort\x64\Release\DLLSort.lib and object C:\Users\TheMy\DLLSort\x64\Release\DLLSort.exp
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+  All 28 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  DLLSort.vcxproj -> C:\Users\TheMy\DLLSort\x64\Release\DLLSort.dll

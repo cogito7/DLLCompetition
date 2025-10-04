@@ -1,0 +1,9 @@
+C:\Users\TheMy\DLLSortCSharp\DLLSortCSharp\bin\Release\netstandard2.1\DLLSortCSharp.deps.json
+C:\Users\TheMy\DLLSortCSharp\DLLSortCSharp\bin\Release\netstandard2.1\DLLSortCSharp.dll
+C:\Users\TheMy\DLLSortCSharp\DLLSortCSharp\bin\Release\netstandard2.1\DLLSortCSharp.pdb
+C:\Users\TheMy\DLLSortCSharp\DLLSortCSharp\obj\Release\netstandard2.1\DLLSortCSharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TheMy\DLLSortCSharp\DLLSortCSharp\obj\Release\netstandard2.1\DLLSortCSharp.AssemblyInfoInputs.cache
+C:\Users\TheMy\DLLSortCSharp\DLLSortCSharp\obj\Release\netstandard2.1\DLLSortCSharp.AssemblyInfo.cs
+C:\Users\TheMy\DLLSortCSharp\DLLSortCSharp\obj\Release\netstandard2.1\DLLSortCSharp.csproj.CoreCompileInputs.cache
+C:\Users\TheMy\DLLSortCSharp\DLLSortCSharp\obj\Release\netstandard2.1\DLLSortCSharp.dll
+C:\Users\TheMy\DLLSortCSharp\DLLSortCSharp\obj\Release\netstandard2.1\DLLSortCSharp.pdb
